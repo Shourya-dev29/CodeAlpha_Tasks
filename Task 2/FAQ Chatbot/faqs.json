@@ -1,0 +1,95 @@
+[
+  {
+    "question": "How many tasks do I need to complete?",
+    "answer": "Complete any two or three of the four AI tasks. One task alone is not sufficient for the certificate.",
+    "aliases": [
+      "minimum tasks required",
+      "how many projects for certificate",
+      "can I submit only one task"
+    ]
+  },
+  {
+    "question": "How should I name my GitHub repository?",
+    "answer": "Use CodeAlpha_ProjectName and upload the complete source code.",
+    "aliases": [
+      "github repo naming format",
+      "repository name",
+      "upload code on github"
+    ]
+  },
+  {
+    "question": "How do I submit my projects?",
+    "answer": "Submit completed tasks via the submission form shared in your respective WhatsApp group.",
+    "aliases": [
+      "submission form link",
+      "where to submit project",
+      "whatsapp submission"
+    ]
+  },
+  {
+    "question": "What should I post on LinkedIn?",
+    "answer": "Share your internship status tagging @CodeAlpha, and post a project explanation video with your GitHub repository link.",
+    "aliases": [
+      "linkedin video requirements",
+      "social media post",
+      "linkedin tag"
+    ]
+  },
+  {
+    "question": "What are the AI internship tasks?",
+    "answer": "Language Translation Tool, Chatbot for FAQs, Music Generation with AI, and Object Detection and Tracking.",
+    "aliases": [
+      "list all projects",
+      "what are the four tasks",
+      "available AI projects"
+    ]
+  },
+  {
+    "question": "What is the translation project?",
+    "answer": "Build a UI to choose languages and enter text, use a translation API, and display the translated result. Copy or text-to-speech is optional.",
+    "aliases": [
+      "task one translator",
+      "language translation tool requirements"
+    ]
+  },
+  {
+    "question": "What is the FAQ chatbot task?",
+    "answer": "Collect FAQ pairs, preprocess text using NLP, match questions by similarity or intent, and return the best answer. A chat UI is optional.",
+    "aliases": [
+      "task two chatbot",
+      "faq chatbot requirements"
+    ]
+  },
+  {
+    "question": "What is the music generation task?",
+    "answer": "Collect MIDI data, preprocess note sequences, train a deep learning model such as an LSTM, then generate and save or play music.",
+    "aliases": [
+      "task three music",
+      "midi lstm generation"
+    ]
+  },
+  {
+    "question": "What is the object tracking task?",
+    "answer": "Use OpenCV video input, a pretrained detector, and a tracker such as SORT or Deep SORT. Display bounding boxes, labels and IDs.",
+    "aliases": [
+      "task four detection",
+      "yolo tracking requirements"
+    ]
+  },
+  {
+    "question": "What are internship perks?",
+    "answer": "The PDF lists an offer letter, QR-verified completion certificate, unique ID certificate, performance-based recommendation, placement support and resume support.",
+    "aliases": [
+      "benefits certificate perks",
+      "letter of recommendation"
+    ]
+  },
+  {
+    "question": "How do I contact CodeAlpha?",
+    "answer": "Website: www.codealpha.tech. Email: services@codealpha.tech or services.codealpha@gmail.com. WhatsApp: +91 9336576683.",
+    "aliases": [
+      "contact email phone",
+      "help support whatsapp"
+    ]
+  }
+]
