@@ -150,9 +150,6 @@ CodeAlpha_AI_Tasks/
 
 The screenshots are from the actual project interfaces. Translation and FAQ examples use local service responses. The music model is an educational prototype, trained on a small original algorithmic dataset, not a general-purpose music model.
 
-## Internship Submission
-
-See [task brief](Tasks/AI-Task-Brief.md). The supplied instructions require `CodeAlpha_ProjectName` repositories and ask for two or three tasks. This combined repository is for portfolio presentation; publish individual task folders if required by the submission form. Review, run and understand the projects before recording your own LinkedIn explanation video or submitting them.
 
 ## Disclaimer
 
